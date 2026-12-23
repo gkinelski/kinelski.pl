@@ -5,7 +5,8 @@ import analytics from '../data/analytics.json';
 <div
   class="cookie-consent-v5431"
   data-analytics-consent
-  data-measurement-id={analytics.measurementId}
+  data-container-id={analytics.containerId}
+  data-analytics-enabled={String(analytics.enabled)}
   data-consent-key={analytics.consentKey}
   role="dialog"
   aria-labelledby="cookie-consent-title"
@@ -37,7 +38,9 @@ import analytics from '../data/analytics.json';
     if (!root || root.dataset.initialized === 'true') return;
     root.dataset.initialized = 'true';
 
-    const measurementId = root.dataset.measurementId;
+    const containerId = root.dataset.containerId;
+    const analyticsEnabled = root.dataset.analyticsEnabled === 'true';
+    let tagInitialized = false;
     const consentKey = root.dataset.consentKey || 'kinelski_cookie_consent_v1';
     const settingsButtons = document.querySelectorAll('[data-cookie-settings]');
     const acceptButton = root.querySelector('[data-cookie-accept]');
@@ -73,21 +76,24 @@ import analytics from '../data/analytics.json';
     };
 
     const ensureGoogleTag = () => {
-      if (!measurementId || !/^G-[A-Z0-9]+$/i.test(measurementId)) return;
+      if (!analyticsEnabled || !containerId || !/^GTM-[A-Z0-9]+$/i.test(containerId)) return;
       window.dataLayer = window.dataLayer || [];
       window.gtag = window.gtag || function gtag() {
         window.dataLayer.push(arguments);
       };
-      window.gtag('consent', 'default', deniedConsent);
+      if (!tagInitialized) {
+        window.gtag('consent', 'default', deniedConsent);
+      }
       window.gtag('consent', 'update', grantedConsent);
-      window.gtag('js', new Date());
-      window.gtag('config', measurementId, { send_page_view: true });
+      if (tagInitialized) return;
+      tagInitialized = true;
+      window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
 
-      if (!document.querySelector(`script[data-ga4-tag="${measurementId}"]`)) {
+      if (!document.querySelector(`script[data-gtm-tag="${containerId}"]`)) {
         const script = document.createElement('script');
         script.async = true;
-        script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(measurementId)}`;
-        script.dataset.ga4Tag = measurementId;
+        script.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(containerId)}`;
+        script.dataset.gtmTag = containerId;
         document.head.appendChild(script);
       }
     };

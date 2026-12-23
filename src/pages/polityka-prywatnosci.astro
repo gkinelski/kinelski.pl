@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import analytics from '../data/analytics.json';
 ---
 
 <BaseLayout
@@ -70,7 +71,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <div class="editorial-copy">
         <p>
           Po dobrowolnym wyrażeniu zgody w banerze cookies serwis korzysta z Google
-          Analytics 4 (identyfikator pomiaru <code>G-M6CN2GNB11</code>) do tworzenia
+          Analytics 4 za pośrednictwem Google Tag Manager
+          (kontener <code>{analytics.containerId}</code>) do tworzenia
           zagregowanych statystyk odwiedzin i poprawiania treści. Pomiar nie jest
           uruchamiany przed zgodą. Serwis nie korzysta z Meta Pixel, LinkedIn Insight
           Tag ani reklamowych mechanizmów śledzących. Ustawienia jasnego lub ciemnego
