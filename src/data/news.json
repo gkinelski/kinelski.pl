@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-25",
   "channels": [
     {
       "name": "LinkedIn",
@@ -24,6 +24,29 @@
     }
   ],
   "items": [
+    {
+      "id": "bogdanka-barborka-2026-12-04",
+      "date": "2026-12-04",
+      "displayDate": "4 grudnia 2026 · uzupełniono 25 grudnia",
+      "type": "press",
+      "typeLabel": "Wypowiedź",
+      "source": "Energetyka24",
+      "title": "Jaką rolę odgrywa Bogdanka w planach Grupy Enea?",
+      "excerpt": "Podczas Barbórki Grzegorz Kinelski mówił o roli Bogdanki w strategii Grupy Enea. Jak poinformowała kopalnia, 15 grudnia w Warszawie wiceminister aktywów państwowych Grzegorz Wrona, zarządy Enei i Bogdanki oraz przedstawiciele związków zawodowych omówili realizację deklaracji z 19 listopada. Przedstawiono też harmonogram prac zespołu zajmującego się projektem nowego szybu.",
+      "url": "https://energetyka24.com/surowce/wegiel/bogdanka-chce-siegnac-po-kolejne-poklady-wegla-w-planach-nowy-szyb",
+      "featured": true
+    },
+    {
+      "id": "cyfryzacja-enea-2026-11-26",
+      "date": "2026-11-26",
+      "displayDate": "26 listopada 2026",
+      "type": "press",
+      "typeLabel": "Wypowiedź",
+      "source": "i.pl",
+      "title": "Cyfryzacja w Grupie Enea. Co zmienia się w zarządzaniu energetyką?",
+      "excerpt": "W relacji Marka Knittera z konferencji wynikowej Grzegorz Kinelski wyjaśnia, dlaczego cyfryzacja stała się jednym z filarów rozwoju Enei. Grupa rozwija narzędzia do zarządzania siecią równolegle z inwestycjami w źródła energii i jej magazynowanie.",
+      "url": "https://i.pl/energetyczny-gigant-przyspiesza-stawia-na-cyfryzacje-o-wegiel-jest-spokojny/ar/c3p2-29560207"
+    },
     {
       "id": "enea-muzeum-powstania-wielkopolskiego-2026-11-19",
       "date": "2026-11-19",
@@ -99,8 +122,7 @@
       "source": "Puls Biznesu",
       "title": "Alarm nad Kozienicami nie zmienił planów Enei. Dwie gazówki już w budowie, kolejne czekają na decyzje",
       "excerpt": "W rozmowie z Magdaleną Graniszewską Grzegorz Kinelski omawia postęp budowy bloków gazowo-parowych w Kozienicach, warunki dalszych inwestycji w Połańcu i współpracę grup energetycznych nad systemem wczesnego ostrzegania.",
-      "url": "https://www.pb.pl/alarm-nad-kozienicami-nie-zmienil-planow-enei-dwie-gazowki-juz-w-budowie-kolejne-czekaja-na-decyzje-1269758",
-      "featured": true
+      "url": "https://www.pb.pl/alarm-nad-kozienicami-nie-zmienil-planow-enei-dwie-gazowki-juz-w-budowie-kolejne-czekaja-na-decyzje-1269758"
     },
     {
       "id": "my-company-polska-energy-days-2026-10-21",
